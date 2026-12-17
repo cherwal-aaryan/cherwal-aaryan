@@ -1,4 +1,4 @@
-## Project
+## Projects
 
 ### House Price Prediction (IDC409, Group 18)
 
